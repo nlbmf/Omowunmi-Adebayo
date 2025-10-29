@@ -1,0 +1,32 @@
+public class Main {
+  
+
+    /** Convert from feet to meters */
+    public static double footToMeter(double foot) {
+        return 0.305 * foot;
+    }
+
+    /** Convert from meters to feet */
+    public static double meterToFoot(double meter) {
+        return 3.279 * meter;
+    }
+
+    public static void main(String[] args) {
+        System.out.println("Feet\tMeters\t|\tMeters\tFeet");
+        System.out.println("---------------------------------------------");
+
+        // Display the table for feet and meter conversions
+        double foot = 1.0;
+        double meter = 20.0;
+
+        for (int i = 1; i <= 10; i++) {
+            double feetToMeters = footToMeter(foot);
+            double metersToFeet = meterToFoot(meter);
+
+            System.out.printf("%4.1f\t%6.3f\t|\t%4.1f\t%7.3f\n", foot, feetToMeters, meter, metersToFeet);
+
+            foot++;
+            meter += 5;
+        }
+    }
+}
